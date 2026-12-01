@@ -1,5 +1,7 @@
 # Guia de MPPT24
 
+[Arquivo visual com legendas](docs/arquivo-visual.md)
+
 **Estado:** Perfil público.
 
 Ponto de entrada para os projetos publicados.
